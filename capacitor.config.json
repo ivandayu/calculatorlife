@@ -1,0 +1,8 @@
+{
+  "appId": "com.ivandayu.calculatorlife",
+  "appName": "CalculatorLife",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
